@@ -1,6 +1,6 @@
 # Đề cương chi tiết
 ## Phần 1: Lập trình giao tiếp với Csharp
-*  ### Chương 1: Giới thiệu ngôn ngữ lập trình Csharp
+*  ### [Chương 1: Giới thiệu ngôn ngữ lập trình Csharp](https://github.com/NguyenMinhPhuc/Csharp_LHU/blob/master/Documents/Part01/Charpter01%40GioiThieuNNCsharp.pdf)
 > Mục tiêu: Sinh viên học xong chương có thể
 >  * Hiểu về ngôn ngữ lập trình C#.
 >  * Biết sử dụng các kiểu dữ liệu, biến, cấu trúc trong lập trình Csharp để viết chương trình. 
