@@ -1,2 +1,1 @@
-## Chương 1
-* Nội dung
+## [Chương 1](https://github.com/NguyenMinhPhuc/Csharp_LHU/blob/master/Documents/Part01/Charpter01%40GioiThieuNNCsharp.pdf)
