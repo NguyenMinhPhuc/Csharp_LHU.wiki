@@ -1,6 +1,10 @@
 # Đề cương chi tiết
 ## Phần 1: Lập trình giao tiếp với Csharp
 *  ### Chương 1: Giới thiệu ngôn ngữ lập trình Csharp
+> Mục tiêu: Sinh viên học xong chương có thể
+>  * Hiểu về ngôn ngữ lập trình C#.
+>  * Biết sử dụng các kiểu dữ liệu, biến, cấu trúc trong lập trình Csharp để viết chương trình. 
+>  * Hiểu cách tạo và sử dụng thư viện (DLL) trong C#
 *  ### Chương 2: Giới thiệu lập trình Windows Form
 *  ### Chương 3: Các control cơ bản
 *  ### Chương 4: Các control đặc biệt
